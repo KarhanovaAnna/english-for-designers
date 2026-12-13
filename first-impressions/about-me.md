@@ -1,4 +1,5 @@
 # About me
+![phot of young me in snow, with sunglasses](young-me.jpg)
 ## Welcome to my page :)
 Hi, my name is Anna
 
