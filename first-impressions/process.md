@@ -4,7 +4,7 @@
 
 I presented my Handshake to the class, including my personal introduction and three selected projects. The presentation was an opportunity to introduce my work, explain my design approach and receive feedback from my professor and classmates.
 
-Here to see my presentation
+Here to see my [presentation](handshake.pdf)
 
 ## Feedback & Improvements
 My professor suggested several improvements to my website:
