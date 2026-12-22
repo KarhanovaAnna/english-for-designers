@@ -24,4 +24,5 @@ Following the feedback, I expanded my About Me section and added more personal i
 ## Business Card
 I was absent from the class where we worked on business cards, so I completed this assignment independently at home afterwards
 
-[Back to the main page](index.md) or see [about me](about-me.md) page
+[Back to the main page](index.md) or see [about me](about-me.md) page or check out my [projects](projects.md)
+
