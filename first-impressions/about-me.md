@@ -43,5 +43,5 @@ I'm always open to meeting new people, discovering interesting projects and maki
 
 - **phone:** +420 733 336 098 (rather send me a text than calling , I am Gen Z after all :D)
 
-[Go back to main page](index.md) or see [the process](process.md)
+[Go back to main page](index.md) or see [the process](process.md) or check out my [projects](projects.md)
 
