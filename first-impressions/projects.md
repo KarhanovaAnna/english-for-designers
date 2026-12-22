@@ -87,3 +87,7 @@ This was a book cover redesign of Of Mice and Men by John Steinbeck, created as 
 ### CD cover Redesign - Twenty One Pilots
 I love taking existing designs and giving them my own little twist, so that's exactly what I did with Twenty One Pilots' album Breach. I created a new visual direction while keeping the original story and the band's visual universe in mind. Sometimes I just feel like redesigning things I love and seeing how they would look through my own eyes.
 
+## Like my work so far?
+Hit me up on this email: karhanovaanna11@gmail.com
+
+Now you can go back to the [main page](index.md) or see my [process](process.md) or read [about me](about-me.md) page
