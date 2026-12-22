@@ -68,6 +68,8 @@ I then hand-drew each letter, using the shapes and forms I discovered during the
 
 ## *Project 3* - Music Visual Identity: Horáček Swing Orchestra
 ### ALL THAT JAZZ & A LITTLE GRAPHIC DESIGN
+![set of mockups introducing music brand Horacek](horacek.png)
+
 This project started when I was approached to design concert posters for Horáček Orchestra, a young Czech swing orchestra with a lot of energy, a lively vocal section and a love for modern big-band music.
 
 What started as a poster design collaboration gradually grew into developing a visual identity for the whole orchestra. I wanted the visuals to reflect their playful personality, the atmosphere of their concerts and the timeless charm of swing music.
