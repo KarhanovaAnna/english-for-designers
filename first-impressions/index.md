@@ -28,6 +28,9 @@ Let's make ART! Design with human soul
 **Email:**
 karhanovaanna11@gmail.com
 
+**Do you want see what I do?**
+Click here to see some of [my projects](projects.md)
+
 ## Wanna learn more about me?
 Read [about me](about-me.md)
 
