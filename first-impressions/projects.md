@@ -47,6 +47,8 @@ I also created a little magazine about techno culture, where I could play around
 - **Year:** 2026
 
 ### Experimental Typeface - Glycera
+![set of mockups introducing experimental typeface Glycera](glycera.png)
+
 Glycera is an experimental typeface inspired by my sister, who is a biologist and works with chemicals. I thought it would be fun to take a little inspiration from her world and turn it into something completely different: typography.
 
 I experimented with glycerin, a thick, viscous liquid with a water-like appearance, and used it to create organic and unpredictable shapes. I really enjoyed playing around with the material and seeing how it behaved, because every experiment brought something slightly different.
