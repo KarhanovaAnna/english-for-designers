@@ -3,6 +3,9 @@ I’ve worked on quite a lot of different projects, and I’m kind of an all-rou
 
 ## *Project 1* - Drag Editoral Magazine: Mugged
 ### LIFE'S BETTER IN FULL DRAG
+
+![set of mockups introducing drag magzine Mugged](Drag-magazine.png)
+
 I’ve always loved queer culture, especially the drag scene. To me, drag brings colour, creativity, humour and a little bit of magic into everyday life. And I think that's exactly what the world needs a little more of right now.
 
 Mugged magazine is my way of celebrating drag as an art form. The first issue focuses on drag makeup, treating each look as its own little masterpiece and turning the magazine into a gallery of faces, colours and transformations.
