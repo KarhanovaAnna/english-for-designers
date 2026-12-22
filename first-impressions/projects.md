@@ -79,7 +79,7 @@ One of the main inspirations became the bow ties worn by the musicians, which I 
 ### Project Info:
 - **Project type:** Visual Identity & Art Direction
 - **Role:** Freelance Graphic Designer, Art Direction, Illustration
-- **Deliverables:** Logo, Visual Identity, Concert Posters, Illustrations
+- **Deliverables:** Logo, Visual Identity, Concert Posters, Illustrations, Interactive Web, Socials, Merch, Bussiness Cards
 - **Client:** Horáček Orchestra
 - **Status:** Ongoing 
 - **Year:** 2025 – Present
