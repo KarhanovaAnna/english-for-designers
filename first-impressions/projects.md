@@ -87,6 +87,8 @@ One of the main inspirations became the bow ties worn by the musicians, which I 
 - **Year:** 2025 – Present
 
 ## *More Projects* - Mix of different things I have done
+![set of mockups introducing mixed projects](mix-projects.png)
+
 ### Infographics - Poppy
 Poppy infographic was created for an event at LCI Barcelona, where I decided to explore poppies (máky) through fun facts and botanical information. I illustrated the whole thing myself, trying to make it colourful, playful and educational. One of my favourite fun facts? Some Spanish people didn't know that opium comes from poppies, while back home in the Czech Republic we're just using them to bake cakes. Priorities, right? :D
 
