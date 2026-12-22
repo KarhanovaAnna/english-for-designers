@@ -27,6 +27,8 @@ But this is only the beginning. The idea is to create a whole series exploring d
 
 ## *Project(s) 2* - Typefaces
 ### Modular Typeface - Kessel
+![set of mockups introducing modular typeface Kessel](kessel.png)
+
 Music has always been a big part of my life, and I love exploring how it can inspire visual design. For Kessel, I took inspiration from the architecture and music of Berghain, the iconic techno club in Berlin. I wanted to capture that raw, industrial atmosphere, the brutalist architecture, dark spaces and repetitive rhythms that make techno so special.
 
 Kessel is a modular typeface built from a system of geometric shapes. Using these modules, I created a complete alphabet, including numbers. It was a fun challenge to find a visual system that feels consistent but still leaves room for experimentation.
